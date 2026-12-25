@@ -1,62 +1,43 @@
 import type { User } from "@/features/portfolio/types/user"
 
 export const USER: User = {
-  firstName: "Chánh Đại",
-  lastName: "Nguyễn",
-  displayName: "Chánh Đại",
-  username: "ncdai",
+  firstName: "Mandeep",
+  lastName: "Sharma",
+  displayName: "Mandeep Sharma",
+  username: "manusharma0000123-tech",
   gender: "male",
   pronouns: "he/him",
-  bio: "Creating with code. Small details matter.",
+  bio: "First-year student exploring AI, machine learning, and digital design.",
   taglines: [
-    "Creating with code. Small details matter.",
-    "Design Engineer.",
-    "Open source contributor.",
-    "I own a vintage iPhone.",
+    "First-year student at LPU.",
+    "Exploring AI and machine learning.",
+    "Interested in digital design.",
+    "Learning by building.",
   ],
-  address: "Ho Chi Minh City, Viet Nam",
-  phoneNumberB64: "Kzg0Nzc3ODg4MTQ4", // E.164 format, base64 encoded (https://t.io.vn/base64-string-converter)
-  emailB64: "ZGFpQGNoYW5oZGFpLmNvbQ==", // base64 encoded
-  website: "https://chanhdai.com",
-  jobTitle: "Design Engineer",
-  jobs: [
-    {
-      title: "Design Engineer",
-      company: "shadcncraft",
-      website: "https://shadcncraft.com?atp=ncdai",
-      experienceId: "shadcncraft",
-    },
-    // {
-    //   title: "Founder",
-    //   company: "Quaric",
-    //   website: "https://quaric.com",
-    //   experienceId: "quaric",
-    // },
-  ],
-  about: `- I’m a Design Engineer with 5+ years of experience crafting polished, detail-driven interfaces.
-- I created [chanhdai.com](https://github.com/ncdai/chanhdai.com) (2.4K stars), [React Wheel Picker](https://react-wheel-picker.chanhdai.com) (2M+ downloads, ▲ Vercel OSS Program 2025), and [ZaDark](https://zadark.com) (80K+ downloads, 30K+ users).
+  address: "Phagwara, Punjab, India",
+  phoneNumberB64: "",
+  emailB64: "bWFudXNoYXJtYTAwMDAxMjNAZ21haWwuY29t",
+  website: "https://github.com/manusharma0000123-tech",
+  jobTitle: "Student",
+  jobs: [],
+  about: `I’m a first-year student at Lovely Professional University in Phagwara, exploring artificial intelligence and machine learning.
+
+I also enjoy digital design and thinking about how technology can be clear, useful, and enjoyable to use. I’m at the beginning of my journey and excited to learn by building.
 `,
-  avatar: "https://assets.chanhdai.com/images/chanhdai-avatar-ghibli.webp",
-  avatarOutline:
-    "https://assets.chanhdai.com/images/avatar-macbook-outline.webp?t=1793321200",
-  avatarMonochrome:
-    "https://assets.chanhdai.com/images/avatar-macbook-monochrome.webp?t=1793321200",
-  ogImage:
-    "https://assets.chanhdai.com/images/screenshot-og-image-dark.png?t=1778602757",
-  ogVideo: "https://assets.chanhdai.com/videos/og-video-dark.mp4?t=1794217231",
-  namePronunciationUrl: "https://assets.chanhdai.com/audio/chanhdai.mp3",
-  timeZone: "Asia/Ho_Chi_Minh",
+  avatar: "/images/mandeep/profile-light.webp",
+  avatarOutline: "/images/mandeep/profile-light.webp",
+  avatarMonochrome: "/images/mandeep/profile-dark.webp",
+  ogImage: "",
+  ogVideo: "",
+  namePronunciationUrl: "",
+  timeZone: "Asia/Kolkata",
   keywords: [
-    "ncdai",
-    "nguyenchanhdai",
-    "nguyen chanh dai",
-    "chanhdai",
-    "chanh dai",
-    "iamncdai",
-    "quaric",
-    "zadark",
-    "nguyễn chánh đại",
-    "chánh đại",
+    "Mandeep Sharma",
+    "manusharma0000123-tech",
+    "Lovely Professional University",
+    "AI",
+    "machine learning",
+    "digital design",
   ],
-  dateCreated: "2023-10-20", // YYYY-MM-DD
+  dateCreated: "2026-12-25",
 }

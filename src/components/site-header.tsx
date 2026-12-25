@@ -3,7 +3,7 @@ import Link from "next/link"
 
 import { MAIN_NAV } from "@/config/site"
 import { Separator } from "@/components/ui/separator"
-import { ChanhDaiMark } from "@/components/chanhdai-mark"
+import { MandeepMark } from "@/components/mandeep-mark"
 import { NavDesktop } from "@/components/nav-desktop"
 import { NavItemGitHub } from "@/components/nav-item-github"
 import { ThemeToggle } from "@/components/theme-toggle"
@@ -13,10 +13,6 @@ import { sortBookmarksNewestFirst } from "@/features/bookmark/lib/sort"
 import type { BookmarkPreview } from "@/features/bookmark/types"
 import { getAllDocs } from "@/features/doc/data/documents"
 import type { DocPreview } from "@/features/doc/types/document"
-
-const BrandContextMenu = dynamic(
-  () => import("@/components/brand-context-menu")
-)
 
 const CommandMenu = dynamic(() => import("@/components/command-menu"))
 
@@ -40,11 +36,9 @@ export function SiteHeader() {
   return (
     <header className="sticky top-0 z-50 h-(--header-height) max-w-screen overflow-x-clip bg-background px-2 pt-1">
       <div className="screen-line-top screen-line-bottom mx-auto flex h-full items-center gap-2 border-x border-x-line pr-2 pl-4 group-data-[layout=wide]/layout:container after:z-1 sm:gap-4 md:max-w-3xl">
-        <BrandContextMenu>
-          <Link href="/" aria-label="Home">
-            <ChanhDaiMark className="h-6 shrink-0" />
-          </Link>
-        </BrandContextMenu>
+        <Link href="/" aria-label="Home">
+          <MandeepMark className="h-6 shrink-0" />
+        </Link>
 
         <div className="flex-1" />
 

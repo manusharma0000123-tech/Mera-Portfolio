@@ -1,17 +1,16 @@
 import { USER } from "@/features/portfolio/data/user"
 
-import { ChanhDaiMarkIsometric } from "./chanhdai-mark-isometric"
 import { DiameterDimension } from "./diameter-dimension"
 import { HandwrittenArrow, HandwrittenNote } from "./handwritten-note"
+import { MandeepMarkIsometric } from "./mandeep-mark-isometric"
 import { ProfileTaglines } from "./profile-taglines"
 import { PronounceMyName } from "./pronounce-my-name"
-import { VerifiedIcon } from "./verified-icon"
 
 export function ProfileHeader() {
   return (
     <div className="screen-line-bottom grid grid-cols-[auto_1fr] grid-rows-[1fr_auto] overflow-y-clip border-x border-x-line after:z-1">
       <figure className="relative col-span-2 p-2 sm:col-span-1 sm:col-start-2 sm:p-4">
-        <ChanhDaiMarkIsometric />
+        <MandeepMarkIsometric />
 
         {/* w-36 needs ~1088px before the gutter can hold it without clipping,
             and the mark ignores coarse pointers, so nothing to annotate there. */}
@@ -35,12 +34,12 @@ export function ProfileHeader() {
               <img
                 className="block size-full rounded-[inherit] object-cover select-none dark:hidden"
                 src={USER.avatarOutline}
-                alt="Avatar outline style"
+                alt={USER.displayName}
               />
               <img
                 className="hidden size-full rounded-[inherit] object-cover select-none dark:block"
                 src={USER.avatarMonochrome}
-                alt="Avatar monochrome style"
+                alt={USER.displayName}
               />
               <div className="pointer-events-none absolute inset-0 rounded-[inherit] inset-ring-1 inset-ring-foreground dark:inset-ring-foreground/20" />
 
@@ -59,12 +58,10 @@ export function ProfileHeader() {
           <div className="flex -translate-x-px items-center gap-2 pl-4">
             <h1
               className="-translate-y-px text-3xl/none font-medium tracking-tight"
-              lang="vi"
+              lang="en"
             >
               {USER.displayName}
             </h1>
-
-            <VerifiedIcon className="size-4.5 select-none" aria-hidden />
 
             {USER.namePronunciationUrl && (
               <PronounceMyName
